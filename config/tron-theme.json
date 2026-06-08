@@ -1,0 +1,29 @@
+{
+    "colors": {
+        "r": 0,
+        "g": 255,
+        "b": 90,
+        "black": "#000000",
+        "light_black": "#050d08",
+        "grey": "#1a2e1f"
+    },
+    "cssvars": {
+        "font_main": "United Sans Medium",
+        "font_main_light": "United Sans Light"
+    },
+    "terminal": {
+        "fontFamily": "Fira Mono",
+        "cursorStyle": "block",
+        "foreground": "#00ff5a",
+        "background": "#050d08",
+        "cursor": "#00ff5a",
+        "cursorAccent": "#00ff5a",
+        "selection": "rgba(0,255,90,0.3)"
+    },
+    "globe": {
+        "base": "#000000",
+        "marker": "#00ff5a",
+        "pin": "#00ff5a",
+        "satellite": "#00ff5a"
+    }
+}
